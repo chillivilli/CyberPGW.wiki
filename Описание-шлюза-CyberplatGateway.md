@@ -89,6 +89,7 @@ http://www.cyberplat.ru/download/API_CyberPlat.pdf
 * TERM_ID - передается код точки TerminalID.
 * COMMENT - передаются через дефис номер InitialSessionNumber платежа и код точки TerminalID.
 * ACCEPT_KEYS - передается значение skey_num из конфига шлюза.
+
 ### Запрос на оплату
 * SD - код дилера используемой точки Киберлпат.
 * AP - код используемой точки Киберплат.
@@ -101,6 +102,7 @@ http://www.cyberplat.ru/download/API_CyberPlat.pdf
 * PAY_TOOL - всегда значение "0" (наличные).
 * TERM_ID - передается код точки TerminalID.
 * ACCEPT_KEYS - передается значение skey_num из конфига шлюза.
+
 ### Проверка статуса платежа
 * SESSION - уникальный номер сессии (см. api). Тот же номер, по которому проводилась проверка номера после сохранения на сервере и оплата.
 * ACCEPT_KEYS - передается значение skey_num из конфига шлюза.
