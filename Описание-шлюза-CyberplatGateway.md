@@ -128,11 +128,11 @@ END SIGNATURE
 * SESSION - уникальный номер сессии (см. api)
 * NUMBER/ACCOUNT/etc - параметра ввода платежа (Params).
 * AMOUNT - сумма платежа без учета комиссии с клиента (к зачислению).
-* AMOUNT_ALL - сумма платежа с учетом комиссии с клиента. Если show_amount_all=0, передается равным AMOUNT.
+* AMOUNT_ALL - сумма платежа с учетом комиссии с клиента. Если show_amount_all=0, передается равным AMOUNT. Не передается для Transit Check.
 * REQ_TYPE - передается только для запроса TransitCheck. Значение "1".
 * PAY_TOOL - всегда значение "0" (наличные).
 * TERM_ID - передается код точки TerminalID.
-* COMMENT - передаются через дефис номер InitialSessionNumber платежа и код точки TerminalID.
+* COMMENT - передаются через дефис номер InitialSessionNumber платежа и код точки TerminalID. Не передается для Transit Check.
 * ACCEPT_KEYS - передается значение skey_num из конфига шлюза.
 
 ### Запрос на оплату
